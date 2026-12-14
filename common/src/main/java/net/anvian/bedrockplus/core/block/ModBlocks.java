@@ -7,7 +7,7 @@ import net.anvian.bedrockplus.core.config.ModConfigs;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 
@@ -23,6 +23,6 @@ public class ModBlocks {
             .mapColor(MapColor.COLOR_BLACK)
             .strength((float) config.blockOfImpureBedrockHardness, (float) config.blockOfImpureBedrockResistance)
             .requiresCorrectToolForDrops()
-            .sound(SoundType.NETHERITE_BLOCK)
+            .sound(BlockSoundSets.NETHERITE_BLOCK)
             .setId(RegistryUtil.key(Registries.BLOCK, Constants.MOD_ID, Constants.IMPURE_BEDROCK_BLOCK_ID)));
 }
